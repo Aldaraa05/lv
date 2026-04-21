@@ -27,6 +27,19 @@ body {
   overflow-x: hidden;
 }
 
+/* Screen-reader only utility */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 /* ──────────────────────────────────────────
      TOP BAR
   ────────────────────────────────────────── */
@@ -111,6 +124,7 @@ header {
   cursor: pointer;
   font-size: 17px;
   color: var(--lv-black);
+  text-decoration: none;
   transition: opacity 0.2s;
 }
 .nav-icon:hover {
@@ -334,6 +348,7 @@ header {
   color: var(--lv-mid);
   margin-bottom: 7px;
 }
+/* h3 used for card names — reset to match original design */
 .card-name {
   font-family: var(--serif);
   font-size: 20px;
@@ -548,6 +563,13 @@ header {
   color: var(--lv-black);
   margin-bottom: 4px;
 }
+.scroll-card-info .name a {
+  color: var(--lv-black);
+  text-decoration: none;
+}
+.scroll-card-info .name a:hover {
+  text-decoration: underline;
+}
 .scroll-card-info .price {
   font-size: 11px;
   letter-spacing: 1px;
@@ -603,6 +625,7 @@ header {
   margin-bottom: 14px;
   color: var(--lv-gold);
 }
+/* h3 for service names */
 .service-name {
   font-family: var(--serif);
   font-size: 16px;
@@ -642,6 +665,7 @@ footer {
   color: var(--lv-white);
   margin-bottom: 20px;
   display: block;
+  text-decoration: none;
 }
 .footer-brand p {
   font-size: 11.5px;
