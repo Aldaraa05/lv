@@ -781,7 +781,52 @@ footer {
 }
 
 /* ──────────────────────────────────────────
-     MOBILE
+     EDITORIAL TEXT — word count & content
+  ────────────────────────────────────────── */
+.editorial-text {
+  padding: 70px 60px;
+  background: var(--lv-white);
+  border-top: 1px solid var(--lv-light);
+  border-bottom: 1px solid var(--lv-light);
+}
+.editorial-text-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.editorial-text-title {
+  font-family: var(--serif);
+  font-size: clamp(20px, 2.2vw, 28px);
+  font-weight: 400;
+  letter-spacing: 1.5px;
+  color: var(--lv-black);
+  margin-bottom: 20px;
+  line-height: 1.25;
+}
+.editorial-text-col p {
+  font-size: 13px;
+  line-height: 2;
+  color: var(--lv-mid);
+  letter-spacing: 0.4px;
+  margin-bottom: 18px;
+}
+.editorial-text-col p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .editorial-text {
+    padding: 50px 24px;
+  }
+  .editorial-text-inner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+
+/* ──────────────────────────────────────────
   ────────────────────────────────────────── */
 @media (max-width: 768px) {
   .nav-main {
